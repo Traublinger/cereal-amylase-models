@@ -1,0 +1,3265 @@
+{
+  "status": "passed",
+  "check_count": 650,
+  "checks": [
+    {
+      "check": "92 native Word-Formeln",
+      "status": "passed",
+      "detail": "90 vollständige OMML-Bäume unverändert; in Gleichung3und42 ist ausschließlich der semantisch gleiche obere Balken als natives m:bar gesetzt, um den beobachteten Akzentfehler zu beheben."
+    },
+    {
+      "check": "52 Tabellen und1027 Zellen",
+      "status": "passed",
+      "detail": "Vollständige Tabellenanzahl und Zellenzahl, einschließlich technischer Anhänge."
+    },
+    {
+      "check": "Sämtliche Tabelleninhalte unverändert zur Referenz",
+      "status": "passed",
+      "detail": "Alle1027 Zellen stimmen mit der Buchvorlage überein; keine ungesicherte Änderung von Mess- oder Rechenwerten."
+    },
+    {
+      "check": "Vollständiger Haupttext und Anhänge",
+      "status": "passed",
+      "detail": "Blockweiser Vergleich des gesamten Hauptteils; einzige neue Quellenkorrektur ist die geprüfte GUM-Bezeichnung in[14]."
+    },
+    {
+      "check": "Impressum am Ende",
+      "status": "passed",
+      "detail": "Die vom Autor festgelegte Ebook-Reihenfolge bleibt erhalten."
+    },
+    {
+      "check": "Korrekturstand sichtbar",
+      "status": "passed",
+      "detail": "Ausgabenummer1.1 bleibt; der Berichtigungsstand ist ausdrücklich datiert."
+    },
+    {
+      "check": "Elf Abbildungen vollständig; eine Darstellungsberichtigung",
+      "status": "passed",
+      "detail": "Zehn Bilddateien unverändert; Abbildung8 aus den unveränderten sechs Kennzahlen in Tabelle23 mit vollständig sichtbaren Achsentexten neu gezeichnet. Konvertierungsmarke entfernt."
+    },
+    {
+      "check": "Word-Beziehungsziele auflösbar",
+      "status": "passed",
+      "detail": "Abbildungen und Beziehungsschlüssel verweisen auf vorhandene Paketobjekte."
+    },
+    {
+      "check": "Gültiger numerischer OOXML-Revisionszähler",
+      "status": "passed",
+      "detail": "Kein semantischer Versionsstring im numerischen Revisionsfeld."
+    },
+    {
+      "check": "Word-Lesezeichen eindeutig und vollständig",
+      "status": "passed",
+      "detail": "168 Lesezeichennamen;168 interne Verweise auflösbar."
+    },
+    {
+      "check": "85 vollständige Literaturkennungen",
+      "status": "passed",
+      "detail": "Jede Referenznummer1bis85 erscheint genau einmal im Literaturverzeichnis."
+    },
+    {
+      "check": "Alle Literaturverweise zugeordnet",
+      "status": "passed",
+      "detail": "Keine verwaiste Zitationsnummer; alle85 Literaturpositionen im Text belegt."
+    },
+    {
+      "check": "GUM-Korrektur genau einmal",
+      "status": "passed",
+      "detail": "Amendment1:2026 wird von Supplement1:JCGM101:2008 unterschieden."
+    },
+    {
+      "check": "Bekannte Bedeutungsfehler entfernt",
+      "status": "passed",
+      "detail": "Die dokumentierten Fehlformulierungen sind im wiederhergestellten Text nicht enthalten."
+    },
+    {
+      "check": "EPUB-ZIP ohne doppelte Einträge",
+      "status": "passed",
+      "detail": "Alle ZIP-Pfade eindeutig."
+    },
+    {
+      "check": "EPUB-mimetype korrekt",
+      "status": "passed",
+      "detail": "Erster Eintrag unkomprimiert und mit exakt passendem Inhalt."
+    },
+    {
+      "check": "EPUB-Manifest vollständig",
+      "status": "passed",
+      "detail": "Alle Manifestziele vorhanden und IDs eindeutig."
+    },
+    {
+      "check": "EPUB-Lesereihenfolge gültig",
+      "status": "passed",
+      "detail": "Jeder Spine-Eintrag verweist auf ein Manifestobjekt."
+    },
+    {
+      "check": "EPUB-Datierung aktualisiert",
+      "status": "passed",
+      "detail": "Technischer Berichtigungsstand28.November2026."
+    },
+    {
+      "check": "EPUB-Titel stimmt mit wiederhergestelltem Word-Titel",
+      "status": "passed",
+      "detail": "Rückkehr zur dokumentierten Titelfassung von Buch und EPUB; Live-Shop-Titel bleibt separat unbestätigt."
+    },
+    {
+      "check": "EPUB-IDs eindeutig in EPUB/chapter00.xhtml",
+      "status": "passed",
+      "detail": "Eindeutigkeit innerhalb jeder XHTML-Datei."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "EPUB-IDs eindeutig in EPUB/chapter01.xhtml",
+      "status": "passed",
+      "detail": "Eindeutigkeit innerhalb jeder XHTML-Datei."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "EPUB-IDs eindeutig in EPUB/chapter02.xhtml",
+      "status": "passed",
+      "detail": "Eindeutigkeit innerhalb jeder XHTML-Datei."
+    },
+    {
+      "check": "Bildbeschreibung EPUB/chapter02.xhtml",
+      "status": "passed",
+      "detail": "Nichtleerer Alternativtext."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "EPUB-IDs eindeutig in EPUB/chapter03.xhtml",
+      "status": "passed",
+      "detail": "Eindeutigkeit innerhalb jeder XHTML-Datei."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "EPUB-IDs eindeutig in EPUB/chapter04.xhtml",
+      "status": "passed",
+      "detail": "Eindeutigkeit innerhalb jeder XHTML-Datei."
+    },
+    {
+      "check": "MathML-Manifestkennzeichnung EPUB/chapter04.xhtml",
+      "status": "passed",
+      "detail": "Das Kapitel mit nativer Mathematik ist entsprechend deklariert."
+    },
+    {
+      "check": "Bildbeschreibung EPUB/chapter04.xhtml",
+      "status": "passed",
+      "detail": "Nichtleerer Alternativtext."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "EPUB-IDs eindeutig in EPUB/chapter05.xhtml",
+      "status": "passed",
+      "detail": "Eindeutigkeit innerhalb jeder XHTML-Datei."
+    },
+    {
+      "check": "MathML-Manifestkennzeichnung EPUB/chapter05.xhtml",
+      "status": "passed",
+      "detail": "Das Kapitel mit nativer Mathematik ist entsprechend deklariert."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "EPUB-IDs eindeutig in EPUB/chapter06.xhtml",
+      "status": "passed",
+      "detail": "Eindeutigkeit innerhalb jeder XHTML-Datei."
+    },
+    {
+      "check": "MathML-Manifestkennzeichnung EPUB/chapter06.xhtml",
+      "status": "passed",
+      "detail": "Das Kapitel mit nativer Mathematik ist entsprechend deklariert."
+    },
+    {
+      "check": "Bildbeschreibung EPUB/chapter06.xhtml",
+      "status": "passed",
+      "detail": "Nichtleerer Alternativtext."
+    },
+    {
+      "check": "Bildbeschreibung EPUB/chapter06.xhtml",
+      "status": "passed",
+      "detail": "Nichtleerer Alternativtext."
+    },
+    {
+      "check": "Bildbeschreibung EPUB/chapter06.xhtml",
+      "status": "passed",
+      "detail": "Nichtleerer Alternativtext."
+    },
+    {
+      "check": "Bildbeschreibung EPUB/chapter06.xhtml",
+      "status": "passed",
+      "detail": "Nichtleerer Alternativtext."
+    },
+    {
+      "check": "Bildbeschreibung EPUB/chapter06.xhtml",
+      "status": "passed",
+      "detail": "Nichtleerer Alternativtext."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "EPUB-IDs eindeutig in EPUB/chapter07.xhtml",
+      "status": "passed",
+      "detail": "Eindeutigkeit innerhalb jeder XHTML-Datei."
+    },
+    {
+      "check": "Bildbeschreibung EPUB/chapter07.xhtml",
+      "status": "passed",
+      "detail": "Nichtleerer Alternativtext."
+    },
+    {
+      "check": "Bildbeschreibung EPUB/chapter07.xhtml",
+      "status": "passed",
+      "detail": "Nichtleerer Alternativtext."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "EPUB-IDs eindeutig in EPUB/chapter08.xhtml",
+      "status": "passed",
+      "detail": "Eindeutigkeit innerhalb jeder XHTML-Datei."
+    },
+    {
+      "check": "Bildbeschreibung EPUB/chapter08.xhtml",
+      "status": "passed",
+      "detail": "Nichtleerer Alternativtext."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "EPUB-IDs eindeutig in EPUB/chapter09.xhtml",
+      "status": "passed",
+      "detail": "Eindeutigkeit innerhalb jeder XHTML-Datei."
+    },
+    {
+      "check": "MathML-Manifestkennzeichnung EPUB/chapter09.xhtml",
+      "status": "passed",
+      "detail": "Das Kapitel mit nativer Mathematik ist entsprechend deklariert."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "EPUB-IDs eindeutig in EPUB/chapter10.xhtml",
+      "status": "passed",
+      "detail": "Eindeutigkeit innerhalb jeder XHTML-Datei."
+    },
+    {
+      "check": "MathML-Manifestkennzeichnung EPUB/chapter10.xhtml",
+      "status": "passed",
+      "detail": "Das Kapitel mit nativer Mathematik ist entsprechend deklariert."
+    },
+    {
+      "check": "Bildbeschreibung EPUB/chapter10.xhtml",
+      "status": "passed",
+      "detail": "Nichtleerer Alternativtext."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "EPUB-IDs eindeutig in EPUB/chapter11.xhtml",
+      "status": "passed",
+      "detail": "Eindeutigkeit innerhalb jeder XHTML-Datei."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "EPUB-IDs eindeutig in EPUB/chapter12.xhtml",
+      "status": "passed",
+      "detail": "Eindeutigkeit innerhalb jeder XHTML-Datei."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "EPUB-IDs eindeutig in EPUB/chapter13.xhtml",
+      "status": "passed",
+      "detail": "Eindeutigkeit innerhalb jeder XHTML-Datei."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "EPUB-IDs eindeutig in EPUB/chapter14.xhtml",
+      "status": "passed",
+      "detail": "Eindeutigkeit innerhalb jeder XHTML-Datei."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "EPUB-IDs eindeutig in EPUB/chapter15.xhtml",
+      "status": "passed",
+      "detail": "Eindeutigkeit innerhalb jeder XHTML-Datei."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "EPUB-IDs eindeutig in EPUB/chapter16.xhtml",
+      "status": "passed",
+      "detail": "Eindeutigkeit innerhalb jeder XHTML-Datei."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "EPUB-IDs eindeutig in EPUB/nav.xhtml",
+      "status": "passed",
+      "detail": "Eindeutigkeit innerhalb jeder XHTML-Datei."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "Lokales EPUB-Ziel",
+      "status": "passed",
+      "detail": "Vorhandenes lokales Verweisziel."
+    },
+    {
+      "check": "Lokaler EPUB-Anker",
+      "status": "passed",
+      "detail": "Vorhandenes internes Fragmentziel."
+    },
+    {
+      "check": "EPUB-Mathematik unverändert",
+      "status": "passed",
+      "detail": "Alle92 MathML-Bäume stimmen mit dem bereits korrekten vorliegenden EPUB überein."
+    },
+    {
+      "check": "Nur dokumentiert unterstützte MathML-Tags",
+      "status": "passed",
+      "detail": "Tagliste gegen die primäre KDP-Dokumentation zum verbesserten Schriftsatz geprüft; keine Garantie für jede Gerätekonfiguration."
+    },
+    {
+      "check": "EPUB-Formelquelle gegen Word unabhängig extrahiert",
+      "status": "passed",
+      "detail": "Die92 ursprünglichen TeX-Annotationen stimmen mit der separaten Pandoc-Auslesung der unveränderten Buchformeln überein."
+    },
+    {
+      "check": "EPUB-Tabellen vollständig und textgleich",
+      "status": "passed",
+      "detail": "Alle1027 Quellzellen rekonstruiert:52 logische Tabellen in100 lesefreundlichen EPUB-Teiltabellen; Umbruchleerraum ignoriert."
+    },
+    {
+      "check": "Berichtigte Grafik in beiden Formaten gleich",
+      "status": "passed",
+      "detail": "EPUB und Word verwenden dieselbe vollständig beschriftete eigene Grafik."
+    },
+    {
+      "check": "Alle sechs Grafikwerte gegen unveränderte Tabelle23",
+      "status": "passed",
+      "detail": "Vollständiger Abgleich der gezeichneten gerundeten Quantile; keine neuen Mess- oder Simulationswerte."
+    },
+    {
+      "check": "EPUB-Quellenkorrektur und Datierung",
+      "status": "passed",
+      "detail": "Beide Ebook-Formate enthalten denselben verifizierten Quellenhinweis und denselben Berichtigungsstand."
+    }
+  ],
+  "math_expressions": 92,
+  "tables": 52,
+  "table_cells": 1027,
+  "bibliography_entries": 85,
+  "epub_physical_tables": 100,
+  "epub_local_references_checked": 589,
+  "epub_images_with_alt_checked": 11,
+  "publication_file_at_Amazon_verified": false,
+  "source_scope": "Complete file comparison and reference-number integrity; not a fresh full-text review of every cited publication."
+}

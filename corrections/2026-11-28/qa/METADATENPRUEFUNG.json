@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "CITATION.cff_schema": "1.2.0",
+  "schema_sha256": "0b8d22140da702d766df318dcff3a91af2f39521298dcf36d76315fd99cc169b",
+  "metadata_template_json_valid": true,
+  "new_DOI_not_invented": true,
+  "publication_date_not_assumed": true,
+  "version_label": "1.1-r20261128",
+  "old_record_live_verified": false
+}
