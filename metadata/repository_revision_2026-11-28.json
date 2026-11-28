@@ -1,0 +1,33 @@
+{
+  "prepared_on": "2026-11-28",
+  "repository_packaging_version": "1.1.0",
+  "status": "validated snapshot prepared for upload to a private repository",
+  "intended_repository": "Traublinger/cereal-amylase-models",
+  "source_repository": "Shmendric/cereal-amylase-models",
+  "source_commit": "5188bb6446c7c745a350b7854fea887f244c32a6",
+  "research_edition": "1.0",
+  "research_manuscript": 36,
+  "scientific_baseline_modified": false,
+  "book_revision": "1.1-r20261128",
+  "book_path": "book/de/1.1-r20261128",
+  "correction_path": "corrections/2026-11-28",
+  "new_DOI_assigned": false,
+  "github_release_published": false,
+  "relocated_followup": {
+    "from": "research/maltose_model_bounds_note_2026_11_23",
+    "to": "followups/maltose_model_bounds_note_2026_11_23",
+    "reason": "Follow-up files were outside the frozen baseline manifest and prevented its integrity verification.",
+    "code_changes": [
+      "source input path",
+      "correct source SHA-256 against unchanged baseline manifest and original research archive"
+    ],
+    "input_sha256": "22cb4f0a34deaa17a001d4f2d0ea18637ae960009885b7753376c145fd604507",
+    "previous_readme_sha256": "d40867e07ec1333931a46df1cbe88a0eef42833782d1714f9dab0f9e2d0f7e5e",
+    "previous_code_checksum": "d40867e07ec1333931a46df1cbe88a0eef42833782d1714f9dab0f7e5e",
+    "all14_input_values_match_nominal_table": true,
+    "scientific_functions_modified": false
+  },
+  "repository_url": "https://github.com/Traublinger/cereal-amylase-models",
+  "repository_visibility": "private",
+  "authenticated_account_verified": true
+}
