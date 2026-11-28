@@ -1,0 +1,4 @@
+Buchfassung 1.1
+Berichtigungsstand: 2026-11-28
+Vorgeschlagene Zenodo-Versionsbezeichnung: 1.1-r20261128
+Vorbereiteter Dateistand; keine behauptete bereits erfolgte Veroeffentlichung.

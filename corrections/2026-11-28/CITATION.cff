@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Bitte zitieren Sie die deutsche Buchfassung und ergaenzen Sie nach der Veroeffentlichung die von Zenodo vergebene Versions-DOI."
+type: dataset
+title: "Korrekturbegleitmaterial zur deutschen Buchfassung: Aussagekraft und Grenzen kinetischer Modelle der enzymatischen Staerkehydrolyse in Getreidesystemen"
+authors:
+  - family-names: Traublinger
+    given-names: Stefan
+version: "1.1-r20261128"
+preferred-citation:
+  type: book
+  title: "Aussagekraft und Grenzen kinetischer Modelle der enzymatischen Stärkehydrolyse in Getreidesystemen"
+  authors:
+    - family-names: Traublinger
+      given-names: Stefan
+  version: "Buchfassung 1.1, berichtigt am 28. November 2026"
+  languages:
+    - de
+  notes: "Bereitgestellter Berichtigungsstand; neue Versions-DOI und tatsaechliches Veroeffentlichungsdatum sind noch nicht vergeben."
