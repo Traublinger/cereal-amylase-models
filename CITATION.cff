@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: Please cite the associated monograph in preferred-citation for the scientific
+  baseline. The corrected German book files have revision 1.1-r20261128; no new correction
+  or software DOI is assigned here.
+type: software
+title: 'Computational companion: cereal amylases and starch hydrolysis'
+authors:
+- family-names: Traublinger
+  given-names: Stefan
+version: 1.1.0
+keywords:
+- cereal chemistry
+- starch hydrolysis
+- amylases
+- maltose
+- identifiability
+- kinetic modelling
+- measurement uncertainty
+- triticale
+preferred-citation:
+  type: book
+  title: Significance and Limitations of Kinetic Models of Enzymatic Starch Hydrolysis
+    in Cereal Systems
+  authors:
+  - family-names: Traublinger
+    given-names: Stefan
+  doi: 10.5281/zenodo.24378474
+  url: https://zenodo.org/records/24378474
+  date-published: '2026-11-19'
+  year: 2026
+  languages:
+  - de
+  - en
+  publisher:
+    name: Stefan Traublinger
+  notes: Previously documented monograph record with German and English PDFs. The
+    frozen computational baseline remains research edition1.0, manuscript36. Corrected
+    German book files dated28November2026 are supplied separately; their new Zenodo
+    version has not been assigned a DOI in this preparation.

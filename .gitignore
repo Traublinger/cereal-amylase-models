@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+/outputs/
+/research/ergebnisse/laufprotokolle/
+.DS_Store
+Thumbs.db
+
+/followups/**/generated/
