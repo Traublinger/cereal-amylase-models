@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "source_commit": "5188bb6446c7c745a350b7854fea887f244c32a6",
+  "target_repository_intended": "Traublinger/cereal-amylase-models",
+  "frozen_research_files": 104,
+  "frozen_research_integrity_checks": 33,
+  "frozen_research_manifest_and_sums_byte_identical": true,
+  "book_and_correction_checks": 681,
+  "CITATION_cff_schema_1_2_0": "PASS",
+  "followup_input_and_two_nominal_E_fits": "PASS",
+  "new_GitHub_account_access_verified": true,
+  "files_uploaded_to_new_account": null,
+  "new_GitHub_release_created": false,
+  "scope": "Local migration validation and account identity check. No new full research or crossover optimisation run.",
+  "target_repository_created": true,
+  "repository_visibility": "private",
+  "upload_verification": "Pre-upload checkpoint; transfer completion must be verified against the GitHub main branch."
+}

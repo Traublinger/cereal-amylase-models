@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "scientific_functions_AST_unchanged": true,
+  "source_sha256_matches_manifest_and_original_archive": true,
+  "input_series": 2,
+  "points_per_series": 7,
+  "nominal_E_late_RMSE": {
+    "H_STD": 0.7890054783789515,
+    "H_HIGH": 1.4329191087478184
+  },
+  "scope": "Input loading and two nominal E fits after path/checksum repair; not a full rerun of all crossover scenarios."
+}
