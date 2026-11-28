@@ -1,0 +1,24 @@
+{
+  "table": 23,
+  "figure": 8,
+  "scenario_count": 400,
+  "unit": "g Maltose je g eingesetztes Mehl",
+  "rounding": "Unchanged five-decimal values reported in Table 23",
+  "interpretation": "Quantiles of technical image scenarios; not experimental confidence intervals",
+  "rows": [
+    {
+      "model": "Exponential",
+      "label": "E",
+      "q025": 0.01553,
+      "median": 0.01913,
+      "q975": 0.02341
+    },
+    {
+      "model": "Weibull",
+      "label": "W",
+      "q025": 0.01966,
+      "median": 0.02461,
+      "q975": 0.03058
+    }
+  ]
+}
